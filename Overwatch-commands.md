@@ -1,2 +1,2 @@
-!owstats <battletag> played
-!owstats <battletag> winrate
+*!owstats <battletag> played
+*!owstats <battletag> winrate
